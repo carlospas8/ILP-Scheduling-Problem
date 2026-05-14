@@ -1,0 +1,702 @@
+{
+    "NombreSpécialité" : 3,
+    "NombreProfessionnel" : 13,
+    "NombrePatient" : 29,
+    "NombreCréneaux" : 21,
+    "Créneaux" : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "CréneauxFinaux" : [6, 15, 19],
+    "CréneauxNormaux": [0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 20],
+    "NombreTypeRDV" : 14,
+    "TypeRDV" : [
+       {
+          "Nom" : "ADI",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [0],
+          "Patient" : 2,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "ADOS",
+          "NbProfessionnels" : 2,
+          "SpécialitésNécessaires" : [0, 3],
+          "Patient" : 0,
+          "Multiplicité" : 1 
+       },
+       {
+          "Nom" : "WISC",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [0],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "FE",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [0],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "Attention",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [0],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "Vineland",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [0],
+          "Patient" : 2,
+          "Multiplicité" : 1
+       },
+ 
+       {
+          "Nom" : "Psychomoteur",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [1],
+          "Patient" : 0,
+          "Multiplicité" : 2
+       },
+       {
+          "Nom" : "Sensoriel",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [1],
+          "Patient" : 2,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "Graphisme",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [1],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+ 
+       {
+          "Nom" : "LO",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [2],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "LE",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [2],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "LM",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [2],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+       {
+          "Nom" : "COM",
+          "NbProfessionnels" : 1,
+          "SpécialitésNécessaires" : [2],
+          "Patient" : 0,
+          "Multiplicité" : 1
+       },
+ 
+       {
+          "Nom" : "Final",
+          "NbProfessionnels" : 0,
+          "SpécialitésNécessaires" : [],
+          "Patient" : 1,
+          "Multiplicité" : 1,
+          "Remarques" : "Dernier RDV + est compté par défaut dans les parcours"
+       }
+    ],
+ 
+    "RDVSpécialité" : [
+       [0, 1, 2, 3, 4, 5],
+       [6, 7, 8],
+       [9, 10, 11, 12]
+    ],
+ 
+    "Professionnels" : [
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [1, 8, 14, 6, 15, 19],
+          "DisponibilitéADOS" : [0, 1, 2, 7, 8, 9, 14],
+          "Compétences" : [0, 1, 2, 3, 4, 5, 13]
+       },
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [9, 14, 6, 15],
+          "DisponibilitéADOS" : [8, 9, 14],
+          "Compétences" : [0, 1, 2, 3, 4, 5, 13]
+       },
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [11, 17, 6, 15, 19],
+          "DisponibilitéADOS" : [10, 11, 12, 17],
+          "Compétences" : [0, 1, 2, 3, 4, 5, 13]
+       },
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [5, 6],
+          "DisponibilitéADOS" : [5, 6],
+          "Compétences" : [2, 3, 4, 5, 13]
+       },
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [10, 17, 6, 15],
+          "DisponibilitéADOS" : [10, 11, 17],
+          "Compétences" : [0, 1, 2, 3, 4, 5, 13]
+       },
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [4, 6, 19],
+          "DisponibilitéADOS" : [4],
+          "Compétences" : [2, 4, 13]
+       },
+       {
+          "Spécialité" : 0,
+          "Disponibilité" : [0, 12, 6, 15],
+          "DisponibilitéADOS" : [0, 1, 11, 12],
+          "Compétences" : [0, 1, 2, 3, 4, 5, 13]
+       },
+ 
+       {
+          "Spécialité" : 1,
+          "Disponibilité" : [20, 15, 19],
+          "DisponibilitéADOS" : [20],
+          "Compétences" : [6, 7, 8, 13]
+       },
+       {
+          "Spécialité" : 1,
+          "Disponibilité" : [1, 6, 19],
+          "DisponibilitéADOS" : [0, 1, 2],
+          "Compétences" : [6, 7, 8, 13]
+       },
+       {
+          "Spécialité" : 1,
+          "Disponibilité" : [2, 17, 6],
+          "DisponibilitéADOS" : [1, 2, 17],
+          "Compétences" : [6, 7, 8, 13]
+       },
+       {
+          "Spécialité" : 1,
+          "Disponibilité" : [7, 6, 19],
+          "DisponibilitéADOS" : [7, 8],
+          "Compétences" : [6, 7, 8, 13]
+       },
+ 
+       {
+          "Spécialité" : 2,
+          "Disponibilité" : [5, 13, 17, 15, 6, 19],
+          "DisponibilitéADOS" : [5, 13],
+          "Compétences" : [9, 10, 11, 12, 13]
+       },
+       {
+          "Spécialité" : 2,
+          "Disponibilité" : [16, 18, 15, 6, 19],
+          "DisponibilitéADOS" : [16, 18],
+          "Compétences" : [9, 10, 11, 12, 13]
+       }
+    ],
+ 
+    "ProfessionnelsSpécialité" : [
+       [0, 1, 2, 3, 4, 5, 6],
+       [7, 8, 9, 10],
+       [11, 12]
+    ],
+ 
+    "NbProfessionnelsSpécialité" : [7, 4, 2],
+ 
+    "Compatible" : [
+       [0,1],
+       [1,2],
+       [7,8],
+       [8,9],
+       [10,11],
+       [11,12]
+    ],
+ 
+    "Conflits" : [
+       [1, 2, 3],
+       [0, 2, 3],
+       [0, 1, 3],
+       [0, 1, 2],
+       [5, 6],
+       [4, 6],
+       [4, 5],
+       [8, 9, 10, 11, 12],
+       [7, 9, 10, 11, 12],
+       [7, 8, 10, 11, 12],
+       [7, 8, 9, 11, 12],
+       [7, 8, 9, 10, 12],
+       [7, 8, 9, 10, 11],
+       [],
+       [15, 16],
+       [14, 16],
+       [14, 15],
+       [],
+       [19],
+       [18],
+       []
+    ],
+
+   "Patients" : [
+      {
+         "Numéro" : 1,
+         "Date" : "2025-10-01",
+         "NbRDV" : 6,
+         "Parcours" : [0, 1, 2, 6, 9],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [6, 13],
+            [9, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 2,
+         "Date" : "2025-10-01",
+         "NbRDV" : 3,
+         "Parcours" : [2, 3],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13]
+         ],
+         "NbSpécialitéNécess" : 1,
+         "SpécialitésNécessaires" : [0]
+      },
+      {
+         "Numéro" : 3,
+         "Date" : "2025-10-01",
+         "NbRDV" : 4,
+         "Parcours" : [0, 1, 5],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [5, 13]
+         ],
+         "NbSpécialitéNécess" : 1,
+         "SpécialitésNécessaires" : [0]
+      },
+      {
+         "Numéro" : 4,
+         "Date" : "2025-10-01",
+         "NbRDV" : 7,
+         "Parcours" : [2, 3, 4, 9, 10, 11],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [9, 13],
+            [10, 13],
+            [11, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 5,
+         "Date" : "2025-10-07",
+         "NbRDV" : 5,
+         "Parcours" : [0, 1, 9, 12],
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [9, 13],
+            [12, 13]
+         ],
+         "RendezVousFinal" : 13,
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 6,
+         "Date" : "2025-10-15",
+         "NbRDV" : 4,
+         "Parcours" : [2, 4, 8],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [4, 13],
+            [8, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 7,
+         "Date" : "2025-10-15",
+         "NbRDV" : 5,
+         "Parcours" : [2, 3, 4, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 8,
+         "Date" : "2025-10-15",
+         "NbRDV" : 6,
+         "Parcours" : [0, 1, 6, 9, 12],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [6, 13],
+            [9, 13],
+            [12, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 9,
+         "Date" : "2025-10-22",
+         "NbRDV" : 6,
+         "Parcours" : [0, 1, 2, 5, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [5, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 10,
+         "Date" : "2025-10-22",
+         "NbRDV" : 5,
+         "Parcours" : [2, 4, 6, 12],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [4, 13],
+            [6, 13],
+            [12, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+
+      {
+         "Numéro" : 11,
+         "Date" : "2025-10-22",
+         "NbRDV" : 5,
+         "Parcours" : [2, 3, 4, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 12,
+         "Date" : "2025-11-05",
+         "NbRDV" : 3,
+         "Parcours" : [2, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 13,
+         "Date" : "2025-11-12",
+         "NbRDV" : 6,
+         "Parcours" : [2, 3, 4, 9, 10],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [9, 13],
+            [10, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 14,
+         "Date" : "2025-11-13",
+         "NbRDV" : 5,
+         "Parcours" : [0, 1, 2, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 15,
+         "Date" : "2025-11-13",
+         "NbRDV" : 6,
+         "Parcours" : [0, 1, 2, 6, 9],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [6, 13],
+            [9, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 16,
+         "Date" : "2025-11-19",
+         "NbRDV" : 9,
+         "Parcours" : [0, 1, 2, 5, 6, 9, 10, 11],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [5, 13],
+            [6, 13],
+            [9, 13],
+            [10, 13],
+            [11, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 17,
+         "Date" : "2025-11-10",
+         "NbRDV" : 6,
+         "Parcours" : [1, 2, 3, 6, 9],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [1, 13],
+            [2, 13],
+            [3, 13],
+            [6, 13],
+            [9, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 18,
+         "Date" : "2025-11-26",
+         "NbRDV" : 3,
+         "Parcours" : [0, 1],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13]
+         ],
+         "NbSpécialitéNécess" : 1,
+         "SpécialitésNécessaires" : [0]
+      },
+      {
+         "Numéro" : 19,
+         "Date" : "2025-12-03",
+         "NbRDV" : 7,
+         "Parcours" : [2, 3, 4, 9, 11, 12],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [9, 13],
+            [11, 13],
+            [12, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 20,
+         "Date" : "2025-12-03",
+         "NbRDV" : 3,
+         "Parcours" : [2, 5],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [5, 13]
+         ],
+         "NbSpécialitéNécess" : 1,
+         "SpécialitésNécessaires" : [0]
+      },
+
+      {
+         "Numéro" : 21,
+         "Date" : "2025-12-10",
+         "NbRDV" : 4,
+         "Parcours" : [0, 1, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 22,
+         "Date" : "2025-12-10",
+         "NbRDV" : 7,
+         "Parcours" : [2, 3, 4, 6, 9, 10],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [6, 13],
+            [9, 13],
+            [10, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 23,
+         "Date" : "2025-12-11",
+         "NbRDV" : 6,
+         "Parcours" : [2, 3, 4, 9, 10],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [9, 13],
+            [10, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 24,
+         "Date" : "2025-12-11",
+         "NbRDV" : 7,
+         "Parcours" : [0, 1, 2, 3, 4, 8],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [8, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 25,
+         "Date" : "2026-02-11",
+         "NbRDV" : 5,
+         "Parcours" : [0, 1, 2, 12],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [12, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 26,
+         "Date" : "2025-12-16",
+         "NbRDV" : 5,
+         "Parcours" : [2, 3, 9, 12],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [9, 13],
+            [12, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 2]
+      },
+      {
+         "Numéro" : 27,
+         "Date" : "2025-12-17",
+         "NbRDV" : 8,
+         "Parcours" : [2, 3, 4, 7, 8, 9, 10],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [7, 13],
+            [8, 13],
+            [9, 13],
+            [10, 13]
+         ],
+         "NbSpécialitéNécess" : 3,
+         "SpécialitésNécessaires" : [0, 1, 2]
+      },
+      {
+         "Numéro" : 28,
+         "Date" : "2025-12-03",
+         "NbRDV" : 7,
+         "Parcours" : [2, 3, 4, 5, 6, 8],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [2, 13],
+            [3, 13],
+            [4, 13],
+            [5, 13],
+            [6, 13],
+            [8, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      },
+      {
+         "Numéro" : 29,
+         "Date" : "2026-01-07",
+         "NbRDV" : 6,
+         "Parcours" : [0, 1, 2, 5, 6],
+         "RendezVousFinal" : 13,
+         "Précédence" : [
+            [0, 13],
+            [1, 13],
+            [2, 13],
+            [5, 13],
+            [6, 13]
+         ],
+         "NbSpécialitéNécess" : 2,
+         "SpécialitésNécessaires" : [0, 1]
+      }
+   ],
+
+   "NbPatientAdos" : 14,
+
+   "PatientADOS" : [0, 2, 4, 7, 8, 13, 14, 15, 16, 17, 20, 23, 24, 28]
+}
